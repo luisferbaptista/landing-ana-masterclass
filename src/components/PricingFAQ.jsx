@@ -3,7 +3,7 @@ import React from 'react';
 const PricingFAQ = () => {
   return (
     <div className="w-full flex flex-col items-center">
-      <section className="px-4 py-16 w-full max-w-4xl mx-auto">
+      <section id="inversion" className="px-4 py-16 w-full max-w-4xl mx-auto">
         <h2 className="font-display text-3xl font-bold mb-8 text-center text-slate-900">Inversión</h2>
         
         <div className="flex flex-col md:flex-row gap-6 justify-center items-stretch">

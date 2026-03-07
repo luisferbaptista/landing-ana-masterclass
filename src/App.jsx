@@ -6,6 +6,7 @@ import ProgramOverview from './components/ProgramOverview';
 import PricingFAQ from './components/PricingFAQ';
 import UrgencyBooking from './components/UrgencyBooking';
 import Footer from './components/Footer';
+import WhatsAppButton from './components/WhatsAppButton';
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
       </main>
 
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }

@@ -4,7 +4,7 @@ const ProblemSolution = () => {
   return (
     <div className="w-full flex flex-col items-center justify-center">
       {/* Problem Section */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-3xl w-full mx-auto">
+      <section id="problema" className="py-16 px-4 sm:px-6 lg:px-8 max-w-4xl w-full mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight mb-4 uppercase text-slate-900">El Problema</h2>
           <div className="w-24 h-1 bg-slate-900 mx-auto"></div>
@@ -14,14 +14,14 @@ const ProblemSolution = () => {
           ¿Te has sentido frustrado al ver que el resultado no coincide con la foto que te trajo el cliente? No estás solo. La mayoría de los estilistas cometen estos errores fatales:
         </p>
 
-        <ul className="space-y-6">
+        <ul className="space-y-6 md:grid md:grid-cols-3 md:space-y-0 md:gap-6">
           {[
             { title: "Rubios con Manchas", desc: "Aclaraciones desiguales y tonos indeseados que destruyen la confianza de tu cliente y tu reputación." },
             { title: "Daño Capilar Extremo", desc: "Puntas quemadas y cabello quebrado por no entender los límites químicos de cada tipo de fibra." },
             { title: "Decoloraciones Eternas", desc: "Perder horas en el salón sin lograr el nivel de aclaración necesario, perdiendo dinero y tiempo valioso." }
           ].map((item, index) => (
-            <li key={index} className="flex items-start bg-white p-6 shadow-sm border border-slate-100 rounded-lg transition-transform hover:-translate-y-1">
-              <span className="material-icons text-primary text-3xl mr-4 shrink-0">close</span>
+            <li key={index} className="flex flex-col items-start bg-white p-6 shadow-sm border border-slate-100 rounded-lg transition-transform hover:-translate-y-1">
+              <span className="material-icons text-primary text-3xl mb-4 shrink-0">close</span>
               <div>
                 <h3 className="font-bold text-xl mb-2 font-display text-slate-900">{item.title}</h3>
                 <p className="text-slate-600">{item.desc}</p>
@@ -58,7 +58,7 @@ const ProblemSolution = () => {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-12 items-center mb-16">
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center mb-16">
             <div className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-2xl border-4 border-white">
               <img 
                 src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80" 

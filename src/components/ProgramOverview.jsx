@@ -2,15 +2,18 @@ import React from 'react';
 
 const ProgramOverview = () => {
   return (
-    <div className="relative flex flex-col w-full max-w-md mx-auto shadow-sm bg-white overflow-hidden">
-      <h2 className="text-3xl font-bold leading-tight px-6 text-center pb-6 pt-8 font-display text-slate-900">Programa Completo</h2>
+    <div id="programa" className="relative flex flex-col w-full max-w-md md:max-w-4xl lg:max-w-5xl mx-auto shadow-sm bg-white overflow-hidden md:rounded-xl pb-0 md:pb-10">
+      <h2 className="text-3xl md:text-4xl font-bold leading-tight px-6 text-center pb-6 pt-8 font-display text-slate-900">Programa Completo</h2>
 
-      {/* Day 1 Timeline */}
-      <div className="px-6 mb-8">
-        <div className="flex items-center gap-3 mb-6">
-          <div className="bg-slate-900 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm shrink-0">1</div>
-          <h3 className="text-[22px] font-bold leading-tight tracking-tight text-slate-900">Día 1: Teoría & Fundamentos</h3>
-        </div>
+      {/* Content wrapper for md: grid */}
+      <div className="md:grid md:grid-cols-2 md:gap-8 md:px-8">
+        
+        {/* Day 1 Timeline */}
+        <div className="px-6 md:px-0 mb-8 md:mb-0">
+          <div className="flex items-center gap-3 mb-6">
+            <div className="bg-slate-900 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm shrink-0">1</div>
+            <h3 className="text-[22px] font-bold leading-tight tracking-tight text-slate-900">Día 1: Teoría & Fundamentos</h3>
+          </div>
 
         <div className="grid grid-cols-[32px_1fr] gap-x-4">
           {/* Item 1 */}
@@ -48,16 +51,17 @@ const ProgramOverview = () => {
             <p className="text-slate-600 text-sm mt-1">Técnicas base, formulación segura y cuidado de la fibra capilar.</p>
           </div>
         </div>
-      </div>
-
-      <div className="w-full h-px bg-slate-200 mb-8"></div>
-
-      {/* Day 2 Timeline */}
-      <div className="px-6 mb-10">
-        <div className="flex items-center gap-3 mb-6">
-          <div className="bg-slate-900 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm shrink-0">2</div>
-          <h3 className="text-[22px] font-bold leading-tight tracking-tight text-slate-900">Día 2: Aplicación Práctica</h3>
         </div>
+        
+        {/* Divider for mobile only */}
+        <div className="w-full h-px bg-slate-200 mb-8 md:hidden"></div>
+  
+        {/* Day 2 Timeline */}
+        <div className="px-6 md:px-0 mb-10 md:mb-0">
+          <div className="flex items-center gap-3 mb-6">
+            <div className="bg-slate-900 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-sm shrink-0">2</div>
+            <h3 className="text-[22px] font-bold leading-tight tracking-tight text-slate-900">Día 2: Aplicación Práctica</h3>
+          </div>
 
         <div className="grid grid-cols-[32px_1fr] gap-x-4">
           {/* Day 2 Item 1 */}
@@ -88,6 +92,7 @@ const ProgramOverview = () => {
               <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?auto=format&fit=crop&q=80" alt="Soft highlights" className="w-full h-full object-cover" />
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>

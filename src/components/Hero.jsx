@@ -32,7 +32,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative pt-12 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl w-full mx-auto flex flex-col items-center text-center">
+    <section className="relative pt-12 pb-16 px-6 sm:px-8 lg:px-12 max-w-7xl w-full mx-auto flex flex-col items-center text-center">
       <div className="inline-flex items-center space-x-2 bg-slate-100 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-widest text-primary mb-8 border border-slate-200">
         <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
         <span>Masterclass Internacional</span>
@@ -48,9 +48,9 @@ const Hero = () => {
       </p>
 
       {/* Countdown Timer */}
-      <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm mb-12 w-full max-w-md">
+      <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm mb-12 w-full max-w-md sm:max-w-xl">
         <p className="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-4">La clase comienza en:</p>
-        <div className="flex justify-center space-x-4">
+        <div className="flex justify-center space-x-4 sm:space-x-8">
           <div className="flex flex-col items-center">
             <span className="text-3xl font-display font-bold text-primary">{timeLeft.days.toString().padStart(2, '0')}</span>
             <span className="text-xs font-medium text-slate-500 uppercase mt-1">Días</span>
